@@ -1,0 +1,5 @@
+selenium siute->selenium ide,seleum grid,selenium webdriver
+What is Selenium Webdriver?
+1)webdriver is one of the component in Selenium
+2)webdriver is a java interface
+3)webdriver an api
